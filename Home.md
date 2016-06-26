@@ -20,7 +20,7 @@ Make sure power is supplied with 3.3 Volts by the USB-board.
 **DO NOT APPLY MAINS WHEN PROGRAMMING THE UNIT**.
 The programming has a square pad indicating the 3.3 Volts connection:
 
-https://github.com/computourist/ESP8266-MQTT-client/blob/master/ESP_SONOFF_10/images/Image00001.jpg
+![sonoff_socket](https://github.com/computourist/ESP8266-MQTT-client/blob/master/ESP_SONOFF_10/images/Image00001.jpg)
 
 To program, push the button, connect 3.3 Volts, and release the button. You can then flash using Arduino IDE or any other method.
 
