@@ -13,10 +13,15 @@ Message structure is equal to the RFM69-based gateway/node sytem by the same aut
 [Itead](https://www.itead.cc/smart-home/sonoff-wifi-wireless-switch.html) sells a small ESP8266 based control unit that is capable of switching mains current at 10 A. 
 It has a header for programming, so it is easy to change the code and replace it with the MQTT-client code.
 To program the flash memory, an FTDI-USB board has to be connected like shown below:
--->
-Make sure power is supplied with 3.3 Volts by the USB-board. **DO NOT APPLY MAINS WHEN PROGRAMMING THE UNIT**.
+
+![ftdi](https://github.com/computourist/ESP8266-MQTT-client/blob/master/ESP_SONOFF_10/images/ftdi.png)
+
+Make sure power is supplied with 3.3 Volts by the USB-board. 
+**DO NOT APPLY MAINS WHEN PROGRAMMING THE UNIT**.
 The programming has a square pad indicating the 3.3 Volts connection:
--->
+
+https://github.com/computourist/ESP8266-MQTT-client/blob/master/ESP_SONOFF_10/images/Image00001.jpg
+
 To program, push the button, connect 3.3 Volts, and release the button. You can then flash using Arduino IDE or any other method.
 
 
