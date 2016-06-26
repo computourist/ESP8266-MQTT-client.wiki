@@ -28,11 +28,11 @@ To program, push the button, connect 3.3 Volts, and release the button. You can 
 
 On power-up, the green LED will show the following sequence:
 
-- it wil light up for a second when the WIFI connection is established.
+- it wil light up for a second when the WiFi connection is established.
 - it will go out for one second
 - it wil light up and stay lit indicating an active MQTT link.
 
-The unit I ordered does not have a 433 Mhz function on board, so transistor Q3 is not installed and the red LED is not used. By installing a short wire between R5 and the collector of Q1 the red LED will light up when the relay is activated. The wire connections are shown below:
+The unit I ordered does not have a 433 Mhz function on board, so transistor Q3 is not installed and the red LED is not used. By installing a short wire between R3 and the collector of Q1 the red LED will light up when the relay is activated. The wire connections are shown below:
 
 ![red LED connection](https://github.com/computourist/ESP8266-MQTT-client/blob/master/ESP_SONOFF_10/images/Image00002.jpg)
 
