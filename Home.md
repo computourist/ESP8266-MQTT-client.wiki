@@ -20,7 +20,7 @@ Make sure power is supplied with 3.3 Volts by the USB-board.
 
 --> **DO NOT APPLY MAINS WHEN PROGRAMMING THE UNIT**. <--
 
-The programming has a square pad indicating the 3.3 Volts connection:
+The programming connector has a square pad indicating the 3.3 Volts connection:
 
 ![sonoff_socket](https://github.com/computourist/ESP8266-MQTT-client/blob/master/ESP_SONOFF_10/images/Image00001.jpg)
 
