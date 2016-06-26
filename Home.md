@@ -17,12 +17,19 @@ To program the flash memory, an FTDI-USB board has to be connected like shown be
 ![ftdi](https://github.com/computourist/ESP8266-MQTT-client/blob/master/ESP_SONOFF_10/images/ftdi.png)
 
 Make sure power is supplied with 3.3 Volts by the USB-board. 
-**DO NOT APPLY MAINS WHEN PROGRAMMING THE UNIT**.
+
+--> **DO NOT APPLY MAINS WHEN PROGRAMMING THE UNIT**. <--
+
 The programming has a square pad indicating the 3.3 Volts connection:
 
 ![sonoff_socket](https://github.com/computourist/ESP8266-MQTT-client/blob/master/ESP_SONOFF_10/images/Image00001.jpg)
 
 To program, push the button, connect 3.3 Volts, and release the button. You can then flash using Arduino IDE or any other method.
 
+The unit I ordered does not have a 433 Mhz function on board, so transistor Q3 is not installed and the red LED is not used. By installing a short wire between R5 and the collector of Q1 the red LED will light up when the relay is activated. The wire connections are shown below:
+
+![red LED connection](https://github.com/computourist/ESP8266-MQTT-client/blob/master/ESP_SONOFF_10/images/Image00002.jpg)
+
+![red LED connection](https://github.com/computourist/ESP8266-MQTT-client/blob/master/ESP_SONOFF_10/images/Image00003.jpg)
 
 
