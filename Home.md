@@ -18,7 +18,7 @@ To program the flash memory, an FTDI-USB board has to be connected like shown be
 
 ![ftdi](https://github.com/computourist/ESP8266-MQTT-client/blob/master/ESP_SONOFF_10/images/ftdi.png)
 
-Make sure power is supplied with 3.3 Volts by the USB-board. 
+Make sure power is supplied at 3.3 Volts by the USB-board. 
 
 --> **DO NOT APPLY MAINS WHEN PROGRAMMING THE UNIT**. <--
 
